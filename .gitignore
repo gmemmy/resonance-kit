@@ -1,0 +1,7 @@
+# Xcode
+DerivedData/
+xcuserdata/
+# Node/Bun
+node_modules/t
+# macOS
+.DS_Store
