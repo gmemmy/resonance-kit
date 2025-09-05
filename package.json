@@ -1,0 +1,10 @@
+{
+  "name": "resonancekit",
+  "private": true,
+  "packageManager": "bun@1.1.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "echo 'RN app later'; exit 0",
+    "build": "echo 'native uses Xcode'; exit 0"
+  }
+}
